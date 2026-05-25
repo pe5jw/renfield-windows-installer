@@ -63,7 +63,7 @@ uvx renfield
 Fixes a crash when not1mm sends a NEWDB message before a contest
 is selected (ContestName is None):
 ```
-ModuleNotFoundError: No module named 'renfield.plugins.None'
+ModuleNotFound vanError: No module named 'renfield.plugins.None'
 ```
 
 ### patch_fsutils_renfield.py
@@ -71,9 +71,6 @@ Stores data next to the executable instead of in AppData.
 
 ## Notes
 
-- The PACC plugin is **not** patched in this installer.
-  For the PACC multiplier fix, see
-  [pacc-patch-not1mm-renfield](https://github.com/PE5JW/pacc-patch-not1mm-renfield)
 - Renfield is developed by [mbridak](https://github.com/mbridak/renfield)
 - Not1MM plugins are copied to renfield since renfield uses the same plugin format
 
